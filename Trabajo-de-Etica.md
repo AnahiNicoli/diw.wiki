@@ -1,1 +1,5 @@
-todo el contenido va acá
+Consideramos que se cometió una infracción porque para elaborar dichas páginas no se pide consentimiento, ni se comunica a la Dirección Nacional de Protección de Datos Personales.
+De esta manera se vulnera el artículo 43 (tercer párrafo), y la Ley de Protección de los Datos Personales reconocen que garantizan el derecho de los dueños de las mascotas como titulares de datos personales.
+Si nuestros datos hubiesen sido expuestos podríamos denunciar ante la Dirección Nacional de Protección de Datos Personales de la Agencia de Acceso a la Información Pública o realizar una presentación judicial, acción de Habeas Data. 
+La responsabilidad de proteger los datos personales en primer lugar es del dueño de la veterinaria quien debe preservarlos de terceros porque la información sensible fue otorgada al dueño únicamente. 
+Luego el programador al recibirlos no debería hacerlos públicos aunque estén en su poder ya que no cuenta con el consentimiento de los propietarios de esos datos aunque su comitente se los otorgue.
